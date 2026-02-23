@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: tag-audit-crawler
+    runtime: docker
+    plan: free
+    envVars:
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_KEY
+        sync: false
+      - key: PORT
+        value: 3001
